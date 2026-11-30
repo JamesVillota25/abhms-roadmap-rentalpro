@@ -2,6 +2,12 @@
 
 Interactive development roadmap and workflow tracker. This is the **development control center**, not the rental management application itself.
 
+## Live Demo
+
+**Access the hosted application here:**
+
+[Open ABHMS Roadmap – Live Demo](https://jamesvillota25.github.io/abhms-roadmap-rentalpro/)
+
 ## Structure
 
 ```
