@@ -6,7 +6,6 @@ Interactive development roadmap and workflow tracker. This is the **development 
 
 ```
 abhms-roadmap/
-├── assets/        # Static assets
 ├── css/
 │   └── style.css  # Design system
 ├── js/
